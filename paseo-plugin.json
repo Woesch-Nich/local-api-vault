@@ -2,7 +2,9 @@
   "id": "local-api-vault",
   "name": "Local API Vault",
   "description": "Store personal API keys locally and approve agent requests with one click. Agents never see the raw keys.",
-  "media": [],
+  "media": [
+    "assets/screenshot.png"
+  ],
   "requirements": {
     "paseo": ">=0.23.2"
   }
